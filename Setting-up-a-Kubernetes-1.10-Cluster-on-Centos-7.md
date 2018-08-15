@@ -1,9 +1,9 @@
-disable swap in all machines
+disabling swap in all machines
 ```
 swapoff -a
 vi /etc/fstab
 ```
-disable firewall in all machines
+disabling firewall in all machines
 
 ```
 systemctl stop firewalld
